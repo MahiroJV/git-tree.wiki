@@ -22,6 +22,10 @@ If you're on Linux and facing issues (e.g. missing libraries, AppImage problems)
 👉 **Linux Compatibility Notes**  
 https://github.com/MahiroJV/git-tree/wiki/Linux-Compatibility
 
+
+### for **Arch** users check
+https://github.com/MahiroJV/git-tree.wiki.git
+
 ---
 
 ## ⚙️ Features Documentation
