@@ -24,7 +24,7 @@ https://github.com/MahiroJV/git-tree/wiki/Linux-Compatibility
 
 
 ### for **Arch** users check
-https://github.com/MahiroJV/git-tree.wiki.git
+https://github.com/MahiroJV/git-tree/wiki/Arch-problem
 
 ---
 
