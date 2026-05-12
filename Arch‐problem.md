@@ -44,7 +44,7 @@ On some systems, WebKitGTK libraries may be expected under paths like `/usr/lib/
 For the best experience, use the official installer:
 
 ```bash id="lnx03"
-curl -fsSL https://raw.githubusercontent.com/<repo>/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/MahiroJV/git-tree/master/install.sh | bash
 ```
 
 This automatically installs dependencies, downloads the latest release, and sets up desktop integration.
